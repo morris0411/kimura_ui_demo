@@ -1,0 +1,3037 @@
+{
+  "stocks": [
+    {
+      "id": "blk_0003",
+      "kind": "blk",
+      "dims": {
+        "w": 530,
+        "d": 1000,
+        "h": 2000
+      },
+      "cut_steps": 22,
+      "order": 1,
+      "pieces": [
+        {
+          "piece_id": "2dd3205adb3d4cd6aa562719f92ad6bf",
+          "whd": {
+            "w": 140,
+            "h": 1470,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 1000,
+            "h": 1470,
+            "d": 140
+          },
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "part_id": "comp_0003",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 530,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "b1c8fb95e81a4f51b47f8841ac17c5d3",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            140,
+            0,
+            0
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 850,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "d242be2f219545abb8fe279fed119540",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            140,
+            0,
+            500
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 1275,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "6a46f93d4d4a409a938afc535959fb57",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            300,
+            0,
+            0
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 500,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "dcd82cbb3b304f8181f3c3c910557bb0",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            300,
+            0,
+            500
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 500,
+            "y": 425,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "907bf0b654684de69a02abfe7a047ad7",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            140,
+            425,
+            0
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 500,
+            "y": 850,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "47be9917dc0f4345bbb2958fab6675d1",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            140,
+            425,
+            500
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 500,
+            "y": 1275,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "8333d79b381944f2ab366aa451079031",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            300,
+            425,
+            0
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 1000,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "a674397f6c1c4e07b87abc06d27ec510",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            300,
+            425,
+            500
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 1000,
+            "y": 425,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "793bb12ba9a94b85bcf86f5f56abe2b7",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            140,
+            850,
+            0
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 1000,
+            "y": 850,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "16cbf33792ae4a4596bd04827fdc4d92",
+          "whd": {
+            "w": 160,
+            "h": 425,
+            "d": 500
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            140,
+            850,
+            500
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 1000,
+            "y": 1275,
+            "z": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "blk_0002",
+      "kind": "blk",
+      "dims": {
+        "w": 530,
+        "d": 1000,
+        "h": 2500
+      },
+      "cut_steps": 12,
+      "order": 2,
+      "pieces": [
+        {
+          "piece_id": "0c3375b4b4cd4b5fa6f3715a169bacf2",
+          "whd": {
+            "w": 190,
+            "h": 2200,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 2200,
+            "h": 1000,
+            "d": 190
+          },
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "part_id": "comp_0001",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "3693885f7aa34e5da5113ad653fb3e84",
+          "whd": {
+            "w": 190,
+            "h": 2200,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 2200,
+            "h": 1000,
+            "d": 190
+          },
+          "xyz": [
+            190,
+            0,
+            0
+          ],
+          "part_id": "comp_0001",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 1000,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "dd9e048e887148a389083a16a1e92041",
+          "whd": {
+            "w": 140,
+            "h": 2000,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 1000,
+            "h": 2000,
+            "d": 140
+          },
+          "xyz": [
+            380,
+            0,
+            0
+          ],
+          "part_id": "comp_0003",
+          "part_local_xyz": {
+            "x": 1000,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "46d164f49a2a4a54a4b59a366943c963",
+          "whd": {
+            "w": 530,
+            "h": 140,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 1000,
+            "h": 530,
+            "d": 140
+          },
+          "xyz": [
+            0,
+            2200,
+            0
+          ],
+          "part_id": "comp_0003",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "6699188a6b114c23a1b99c4aecf64884",
+          "whd": {
+            "w": 500,
+            "h": 160,
+            "d": 425
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            0,
+            2340,
+            0
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "a5790d8c3cdf4ab1a0ce2c2b4d96feca",
+          "whd": {
+            "w": 500,
+            "h": 160,
+            "d": 425
+          },
+          "orig_whd": {
+            "w": 500,
+            "h": 425,
+            "d": 160
+          },
+          "xyz": [
+            0,
+            2340,
+            425
+          ],
+          "part_id": "comp_0002",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 425,
+            "z": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "blk_0001",
+      "kind": "blk",
+      "dims": {
+        "w": 530,
+        "d": 1000,
+        "h": 2000
+      },
+      "cut_steps": 4,
+      "order": 3,
+      "pieces": [
+        {
+          "piece_id": "418df969817349768791e09164e9cc42",
+          "whd": {
+            "w": 217,
+            "h": 2000,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 1000,
+            "h": 2000,
+            "d": 217
+          },
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "part_id": "comp_0004",
+          "part_local_xyz": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "piece_id": "9aaada4d83cd491dbed1a2001351459e",
+          "whd": {
+            "w": 217,
+            "h": 2000,
+            "d": 1000
+          },
+          "orig_whd": {
+            "w": 1000,
+            "h": 2000,
+            "d": 217
+          },
+          "xyz": [
+            217,
+            0,
+            0
+          ],
+          "part_id": "comp_0004",
+          "part_local_xyz": {
+            "x": 1000,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "yield": 0.7756168359941945,
+    "cut_steps": 38
+  },
+  "piece_to_part": {
+    "2dd3205adb3d4cd6aa562719f92ad6bf": "comp_0003",
+    "b1c8fb95e81a4f51b47f8841ac17c5d3": "comp_0002",
+    "d242be2f219545abb8fe279fed119540": "comp_0002",
+    "6a46f93d4d4a409a938afc535959fb57": "comp_0002",
+    "dcd82cbb3b304f8181f3c3c910557bb0": "comp_0002",
+    "907bf0b654684de69a02abfe7a047ad7": "comp_0002",
+    "47be9917dc0f4345bbb2958fab6675d1": "comp_0002",
+    "8333d79b381944f2ab366aa451079031": "comp_0002",
+    "a674397f6c1c4e07b87abc06d27ec510": "comp_0002",
+    "793bb12ba9a94b85bcf86f5f56abe2b7": "comp_0002",
+    "16cbf33792ae4a4596bd04827fdc4d92": "comp_0002",
+    "0c3375b4b4cd4b5fa6f3715a169bacf2": "comp_0001",
+    "3693885f7aa34e5da5113ad653fb3e84": "comp_0001",
+    "dd9e048e887148a389083a16a1e92041": "comp_0003",
+    "46d164f49a2a4a54a4b59a366943c963": "comp_0003",
+    "6699188a6b114c23a1b99c4aecf64884": "comp_0002",
+    "a5790d8c3cdf4ab1a0ce2c2b4d96feca": "comp_0002",
+    "418df969817349768791e09164e9cc42": "comp_0004",
+    "9aaada4d83cd491dbed1a2001351459e": "comp_0004"
+  },
+  "part_id_map": {
+    "comp_0001": {
+      "orig_part_id": "P",
+      "src_path": "1120-366_010-1/1120-366_010-1_P_ntrl.txt",
+      "dims": {
+        "w": 2200,
+        "h": 2000,
+        "d": 190
+      }
+    },
+    "comp_0002": {
+      "orig_part_id": "0P",
+      "src_path": "1120-366_007-1/1120-366_007-1_0P_ntrl.txt",
+      "dims": {
+        "w": 1500,
+        "h": 1700,
+        "d": 160
+      }
+    },
+    "comp_0003": {
+      "orig_part_id": "0P1",
+      "src_path": "1120-366_008-1/1120-366_008-1_0P1_ntrl.txt",
+      "dims": {
+        "w": 2000,
+        "h": 2000,
+        "d": 140
+      }
+    },
+    "comp_0004": {
+      "orig_part_id": "0P2",
+      "src_path": "1120-366_008-1/1120-366_008-1_0P2_ntrl.txt",
+      "dims": {
+        "w": 2000,
+        "h": 2000,
+        "d": 217
+      }
+    }
+  },
+  "part_decomposition": {
+    "comp_0003": [
+      {
+        "piece_id": "2dd3205adb3d4cd6aa562719f92ad6bf",
+        "whd": {
+          "w": 140,
+          "h": 1470,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 1000,
+          "h": 1470,
+          "d": 140
+        },
+        "stock_id": "blk_0003",
+        "split_history": [
+          {
+            "axis": "y",
+            "coord": 530
+          }
+        ],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 530,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "dd9e048e887148a389083a16a1e92041",
+        "whd": {
+          "w": 140,
+          "h": 2000,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 1000,
+          "h": 2000,
+          "d": 140
+        },
+        "stock_id": "blk_0002",
+        "split_history": [
+          {
+            "axis": "x",
+            "coord": 1000
+          }
+        ],
+        "part_local_xyz": {
+          "x": 1000,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "46d164f49a2a4a54a4b59a366943c963",
+        "whd": {
+          "w": 530,
+          "h": 140,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 1000,
+          "h": 530,
+          "d": 140
+        },
+        "stock_id": "blk_0002",
+        "split_history": [
+          {
+            "axis": "y",
+            "coord": 530
+          }
+        ],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "comp_0002": [
+      {
+        "piece_id": "b1c8fb95e81a4f51b47f8841ac17c5d3",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 850,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "d242be2f219545abb8fe279fed119540",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 1275,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "6a46f93d4d4a409a938afc535959fb57",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 500,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "dcd82cbb3b304f8181f3c3c910557bb0",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 500,
+          "y": 425,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "907bf0b654684de69a02abfe7a047ad7",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 500,
+          "y": 850,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "47be9917dc0f4345bbb2958fab6675d1",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 500,
+          "y": 1275,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "8333d79b381944f2ab366aa451079031",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 1000,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "a674397f6c1c4e07b87abc06d27ec510",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 1000,
+          "y": 425,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "793bb12ba9a94b85bcf86f5f56abe2b7",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 1000,
+          "y": 850,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "16cbf33792ae4a4596bd04827fdc4d92",
+        "whd": {
+          "w": 160,
+          "h": 425,
+          "d": 500
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0003",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 1000,
+          "y": 1275,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "6699188a6b114c23a1b99c4aecf64884",
+        "whd": {
+          "w": 500,
+          "h": 160,
+          "d": 425
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0002",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "a5790d8c3cdf4ab1a0ce2c2b4d96feca",
+        "whd": {
+          "w": 500,
+          "h": 160,
+          "d": 425
+        },
+        "orig_whd": {
+          "w": 500,
+          "h": 425,
+          "d": 160
+        },
+        "stock_id": "blk_0002",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 425,
+          "z": 0
+        }
+      }
+    ],
+    "comp_0001": [
+      {
+        "piece_id": "0c3375b4b4cd4b5fa6f3715a169bacf2",
+        "whd": {
+          "w": 190,
+          "h": 2200,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 2200,
+          "h": 1000,
+          "d": 190
+        },
+        "stock_id": "blk_0002",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "3693885f7aa34e5da5113ad653fb3e84",
+        "whd": {
+          "w": 190,
+          "h": 2200,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 2200,
+          "h": 1000,
+          "d": 190
+        },
+        "stock_id": "blk_0002",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 1000,
+          "z": 0
+        }
+      }
+    ],
+    "comp_0004": [
+      {
+        "piece_id": "418df969817349768791e09164e9cc42",
+        "whd": {
+          "w": 217,
+          "h": 2000,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 1000,
+          "h": 2000,
+          "d": 217
+        },
+        "stock_id": "blk_0001",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "piece_id": "9aaada4d83cd491dbed1a2001351459e",
+        "whd": {
+          "w": 217,
+          "h": 2000,
+          "d": 1000
+        },
+        "orig_whd": {
+          "w": 1000,
+          "h": 2000,
+          "d": 217
+        },
+        "stock_id": "blk_0001",
+        "split_history": [],
+        "part_local_xyz": {
+          "x": 1000,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "cut_plan": {
+    "stocks": [
+      {
+        "id": "blk_0003",
+        "dims": {
+          "w": 530,
+          "d": 1000,
+          "h": 2000
+        },
+        "order": 1,
+        "cut_sequence": [
+          {
+            "step": 1,
+            "axis": "x",
+            "coord": 140
+          },
+          {
+            "step": 2,
+            "axis": "y",
+            "coord": 1470
+          },
+          {
+            "step": 3,
+            "axis": "z",
+            "coord": 500
+          },
+          {
+            "step": 4,
+            "axis": "x",
+            "coord": 300
+          },
+          {
+            "step": 5,
+            "axis": "y",
+            "coord": 425
+          },
+          {
+            "step": 6,
+            "axis": "x",
+            "coord": 460
+          },
+          {
+            "step": 7,
+            "axis": "y",
+            "coord": 850
+          },
+          {
+            "step": 8,
+            "axis": "y",
+            "coord": 1275
+          }
+        ],
+        "cut_operations": [
+          {
+            "step": 1,
+            "axis": "y",
+            "coord": 1470,
+            "target": {
+              "id": "reg_000001",
+              "parent_id": null,
+              "xyz": [
+                0,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 2000,
+                "d": 1000
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db",
+                "4e4ac68b1a014622aeb8d20fafb86ec6",
+                "50555ff17a1e4380bb8fbb51a95355c4",
+                "56fdbc542810419d9ce6cf75c925b68c",
+                "5885bf37002940e19fdfddfbb40a0686",
+                "6f5a4a87893b4c4694bcf41019379d81",
+                "70e778b40b274c47bde0fb8e352d5dea",
+                "8d06b099f2fa4023930b50f7ae06729c",
+                "d96c469a0252451faeb67b467e7cb83e",
+                "d9da5b7996bc4ee983791483d952f2e6",
+                "e2b8c2cd9f354cd481ef26b9e1991606"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000002",
+                "parent_id": "reg_000001",
+                "xyz": [
+                  0,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 1470,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db",
+                  "4e4ac68b1a014622aeb8d20fafb86ec6",
+                  "50555ff17a1e4380bb8fbb51a95355c4",
+                  "56fdbc542810419d9ce6cf75c925b68c",
+                  "5885bf37002940e19fdfddfbb40a0686",
+                  "6f5a4a87893b4c4694bcf41019379d81",
+                  "70e778b40b274c47bde0fb8e352d5dea",
+                  "8d06b099f2fa4023930b50f7ae06729c",
+                  "d96c469a0252451faeb67b467e7cb83e",
+                  "d9da5b7996bc4ee983791483d952f2e6",
+                  "e2b8c2cd9f354cd481ef26b9e1991606"
+                ]
+              },
+              {
+                "id": "reg_000003",
+                "parent_id": "reg_000001",
+                "xyz": [
+                  0,
+                  1470,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 530,
+                  "d": 1000
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "4e4ac68b1a014622aeb8d20fafb86ec6",
+              "part_id": "comp_0003"
+            }
+          },
+          {
+            "step": 2,
+            "axis": "x",
+            "coord": 140,
+            "target": {
+              "id": "reg_000002",
+              "parent_id": "reg_000001",
+              "xyz": [
+                0,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 1470,
+                "d": 1000
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db",
+                "4e4ac68b1a014622aeb8d20fafb86ec6",
+                "50555ff17a1e4380bb8fbb51a95355c4",
+                "56fdbc542810419d9ce6cf75c925b68c",
+                "5885bf37002940e19fdfddfbb40a0686",
+                "6f5a4a87893b4c4694bcf41019379d81",
+                "70e778b40b274c47bde0fb8e352d5dea",
+                "8d06b099f2fa4023930b50f7ae06729c",
+                "d96c469a0252451faeb67b467e7cb83e",
+                "d9da5b7996bc4ee983791483d952f2e6",
+                "e2b8c2cd9f354cd481ef26b9e1991606"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000004",
+                "parent_id": "reg_000002",
+                "xyz": [
+                  0,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 140,
+                  "h": 1470,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "4e4ac68b1a014622aeb8d20fafb86ec6"
+                ]
+              },
+              {
+                "id": "reg_000005",
+                "parent_id": "reg_000002",
+                "xyz": [
+                  140,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 1470,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db",
+                  "50555ff17a1e4380bb8fbb51a95355c4",
+                  "56fdbc542810419d9ce6cf75c925b68c",
+                  "5885bf37002940e19fdfddfbb40a0686",
+                  "6f5a4a87893b4c4694bcf41019379d81",
+                  "70e778b40b274c47bde0fb8e352d5dea",
+                  "8d06b099f2fa4023930b50f7ae06729c",
+                  "d96c469a0252451faeb67b467e7cb83e",
+                  "d9da5b7996bc4ee983791483d952f2e6",
+                  "e2b8c2cd9f354cd481ef26b9e1991606"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "4e4ac68b1a014622aeb8d20fafb86ec6",
+              "part_id": "comp_0003"
+            }
+          },
+          {
+            "step": 3,
+            "axis": "y",
+            "coord": 425,
+            "target": {
+              "id": "reg_000005",
+              "parent_id": "reg_000002",
+              "xyz": [
+                140,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 1470,
+                "d": 1000
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db",
+                "50555ff17a1e4380bb8fbb51a95355c4",
+                "56fdbc542810419d9ce6cf75c925b68c",
+                "5885bf37002940e19fdfddfbb40a0686",
+                "6f5a4a87893b4c4694bcf41019379d81",
+                "70e778b40b274c47bde0fb8e352d5dea",
+                "8d06b099f2fa4023930b50f7ae06729c",
+                "d96c469a0252451faeb67b467e7cb83e",
+                "d9da5b7996bc4ee983791483d952f2e6",
+                "e2b8c2cd9f354cd481ef26b9e1991606"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000007",
+                "parent_id": "reg_000005",
+                "xyz": [
+                  140,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "5885bf37002940e19fdfddfbb40a0686",
+                  "6f5a4a87893b4c4694bcf41019379d81",
+                  "d9da5b7996bc4ee983791483d952f2e6",
+                  "e2b8c2cd9f354cd481ef26b9e1991606"
+                ]
+              },
+              {
+                "id": "reg_000008",
+                "parent_id": "reg_000005",
+                "xyz": [
+                  140,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 1045,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db",
+                  "50555ff17a1e4380bb8fbb51a95355c4",
+                  "56fdbc542810419d9ce6cf75c925b68c",
+                  "70e778b40b274c47bde0fb8e352d5dea",
+                  "8d06b099f2fa4023930b50f7ae06729c",
+                  "d96c469a0252451faeb67b467e7cb83e"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "5885bf37002940e19fdfddfbb40a0686",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 4,
+            "axis": "z",
+            "coord": 500,
+            "target": {
+              "id": "reg_000007",
+              "parent_id": "reg_000005",
+              "xyz": [
+                140,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 1000
+              },
+              "piece_ids": [
+                "5885bf37002940e19fdfddfbb40a0686",
+                "6f5a4a87893b4c4694bcf41019379d81",
+                "d9da5b7996bc4ee983791483d952f2e6",
+                "e2b8c2cd9f354cd481ef26b9e1991606"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000009",
+                "parent_id": "reg_000007",
+                "xyz": [
+                  140,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "5885bf37002940e19fdfddfbb40a0686",
+                  "d9da5b7996bc4ee983791483d952f2e6"
+                ]
+              },
+              {
+                "id": "reg_000010",
+                "parent_id": "reg_000007",
+                "xyz": [
+                  140,
+                  0,
+                  500
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "6f5a4a87893b4c4694bcf41019379d81",
+                  "e2b8c2cd9f354cd481ef26b9e1991606"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "5885bf37002940e19fdfddfbb40a0686",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 5,
+            "axis": "x",
+            "coord": 300,
+            "target": {
+              "id": "reg_000009",
+              "parent_id": "reg_000007",
+              "xyz": [
+                140,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "5885bf37002940e19fdfddfbb40a0686",
+                "d9da5b7996bc4ee983791483d952f2e6"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000011",
+                "parent_id": "reg_000009",
+                "xyz": [
+                  140,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "5885bf37002940e19fdfddfbb40a0686"
+                ]
+              },
+              {
+                "id": "reg_000012",
+                "parent_id": "reg_000009",
+                "xyz": [
+                  300,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 230,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "d9da5b7996bc4ee983791483d952f2e6"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "5885bf37002940e19fdfddfbb40a0686",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 6,
+            "axis": "x",
+            "coord": 300,
+            "target": {
+              "id": "reg_000010",
+              "parent_id": "reg_000007",
+              "xyz": [
+                140,
+                0,
+                500
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "6f5a4a87893b4c4694bcf41019379d81",
+                "e2b8c2cd9f354cd481ef26b9e1991606"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000013",
+                "parent_id": "reg_000010",
+                "xyz": [
+                  140,
+                  0,
+                  500
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "e2b8c2cd9f354cd481ef26b9e1991606"
+                ]
+              },
+              {
+                "id": "reg_000014",
+                "parent_id": "reg_000010",
+                "xyz": [
+                  300,
+                  0,
+                  500
+                ],
+                "dims": {
+                  "w": 230,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "6f5a4a87893b4c4694bcf41019379d81"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "e2b8c2cd9f354cd481ef26b9e1991606",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 7,
+            "axis": "x",
+            "coord": 460,
+            "target": {
+              "id": "reg_000012",
+              "parent_id": "reg_000009",
+              "xyz": [
+                300,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 230,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "d9da5b7996bc4ee983791483d952f2e6"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000017",
+                "parent_id": "reg_000012",
+                "xyz": [
+                  300,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "d9da5b7996bc4ee983791483d952f2e6"
+                ]
+              },
+              {
+                "id": "reg_000018",
+                "parent_id": "reg_000012",
+                "xyz": [
+                  460,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 70,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "d9da5b7996bc4ee983791483d952f2e6",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 8,
+            "axis": "x",
+            "coord": 460,
+            "target": {
+              "id": "reg_000014",
+              "parent_id": "reg_000010",
+              "xyz": [
+                300,
+                0,
+                500
+              ],
+              "dims": {
+                "w": 230,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "6f5a4a87893b4c4694bcf41019379d81"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000021",
+                "parent_id": "reg_000014",
+                "xyz": [
+                  300,
+                  0,
+                  500
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "6f5a4a87893b4c4694bcf41019379d81"
+                ]
+              },
+              {
+                "id": "reg_000022",
+                "parent_id": "reg_000014",
+                "xyz": [
+                  460,
+                  0,
+                  500
+                ],
+                "dims": {
+                  "w": 70,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "6f5a4a87893b4c4694bcf41019379d81",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 9,
+            "axis": "y",
+            "coord": 850,
+            "target": {
+              "id": "reg_000008",
+              "parent_id": "reg_000005",
+              "xyz": [
+                140,
+                425,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 1045,
+                "d": 1000
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db",
+                "50555ff17a1e4380bb8fbb51a95355c4",
+                "56fdbc542810419d9ce6cf75c925b68c",
+                "70e778b40b274c47bde0fb8e352d5dea",
+                "8d06b099f2fa4023930b50f7ae06729c",
+                "d96c469a0252451faeb67b467e7cb83e"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000025",
+                "parent_id": "reg_000008",
+                "xyz": [
+                  140,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "50555ff17a1e4380bb8fbb51a95355c4",
+                  "56fdbc542810419d9ce6cf75c925b68c",
+                  "70e778b40b274c47bde0fb8e352d5dea",
+                  "8d06b099f2fa4023930b50f7ae06729c"
+                ]
+              },
+              {
+                "id": "reg_000026",
+                "parent_id": "reg_000008",
+                "xyz": [
+                  140,
+                  850,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 620,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db",
+                  "d96c469a0252451faeb67b467e7cb83e"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "70e778b40b274c47bde0fb8e352d5dea",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 10,
+            "axis": "z",
+            "coord": 500,
+            "target": {
+              "id": "reg_000025",
+              "parent_id": "reg_000008",
+              "xyz": [
+                140,
+                425,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 1000
+              },
+              "piece_ids": [
+                "50555ff17a1e4380bb8fbb51a95355c4",
+                "56fdbc542810419d9ce6cf75c925b68c",
+                "70e778b40b274c47bde0fb8e352d5dea",
+                "8d06b099f2fa4023930b50f7ae06729c"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000027",
+                "parent_id": "reg_000025",
+                "xyz": [
+                  140,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "56fdbc542810419d9ce6cf75c925b68c",
+                  "70e778b40b274c47bde0fb8e352d5dea"
+                ]
+              },
+              {
+                "id": "reg_000028",
+                "parent_id": "reg_000025",
+                "xyz": [
+                  140,
+                  425,
+                  500
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "50555ff17a1e4380bb8fbb51a95355c4",
+                  "8d06b099f2fa4023930b50f7ae06729c"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "70e778b40b274c47bde0fb8e352d5dea",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 11,
+            "axis": "x",
+            "coord": 300,
+            "target": {
+              "id": "reg_000027",
+              "parent_id": "reg_000025",
+              "xyz": [
+                140,
+                425,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "56fdbc542810419d9ce6cf75c925b68c",
+                "70e778b40b274c47bde0fb8e352d5dea"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000029",
+                "parent_id": "reg_000027",
+                "xyz": [
+                  140,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "70e778b40b274c47bde0fb8e352d5dea"
+                ]
+              },
+              {
+                "id": "reg_000030",
+                "parent_id": "reg_000027",
+                "xyz": [
+                  300,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 230,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "56fdbc542810419d9ce6cf75c925b68c"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "70e778b40b274c47bde0fb8e352d5dea",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 12,
+            "axis": "x",
+            "coord": 300,
+            "target": {
+              "id": "reg_000028",
+              "parent_id": "reg_000025",
+              "xyz": [
+                140,
+                425,
+                500
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "50555ff17a1e4380bb8fbb51a95355c4",
+                "8d06b099f2fa4023930b50f7ae06729c"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000031",
+                "parent_id": "reg_000028",
+                "xyz": [
+                  140,
+                  425,
+                  500
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "50555ff17a1e4380bb8fbb51a95355c4"
+                ]
+              },
+              {
+                "id": "reg_000032",
+                "parent_id": "reg_000028",
+                "xyz": [
+                  300,
+                  425,
+                  500
+                ],
+                "dims": {
+                  "w": 230,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "8d06b099f2fa4023930b50f7ae06729c"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "50555ff17a1e4380bb8fbb51a95355c4",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 13,
+            "axis": "x",
+            "coord": 460,
+            "target": {
+              "id": "reg_000030",
+              "parent_id": "reg_000027",
+              "xyz": [
+                300,
+                425,
+                0
+              ],
+              "dims": {
+                "w": 230,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "56fdbc542810419d9ce6cf75c925b68c"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000035",
+                "parent_id": "reg_000030",
+                "xyz": [
+                  300,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "56fdbc542810419d9ce6cf75c925b68c"
+                ]
+              },
+              {
+                "id": "reg_000036",
+                "parent_id": "reg_000030",
+                "xyz": [
+                  460,
+                  425,
+                  0
+                ],
+                "dims": {
+                  "w": 70,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "56fdbc542810419d9ce6cf75c925b68c",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 14,
+            "axis": "x",
+            "coord": 460,
+            "target": {
+              "id": "reg_000032",
+              "parent_id": "reg_000028",
+              "xyz": [
+                300,
+                425,
+                500
+              ],
+              "dims": {
+                "w": 230,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "8d06b099f2fa4023930b50f7ae06729c"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000039",
+                "parent_id": "reg_000032",
+                "xyz": [
+                  300,
+                  425,
+                  500
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "8d06b099f2fa4023930b50f7ae06729c"
+                ]
+              },
+              {
+                "id": "reg_000040",
+                "parent_id": "reg_000032",
+                "xyz": [
+                  460,
+                  425,
+                  500
+                ],
+                "dims": {
+                  "w": 70,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "8d06b099f2fa4023930b50f7ae06729c",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 15,
+            "axis": "y",
+            "coord": 1275,
+            "target": {
+              "id": "reg_000026",
+              "parent_id": "reg_000008",
+              "xyz": [
+                140,
+                850,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 620,
+                "d": 1000
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db",
+                "d96c469a0252451faeb67b467e7cb83e"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000043",
+                "parent_id": "reg_000026",
+                "xyz": [
+                  140,
+                  850,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db",
+                  "d96c469a0252451faeb67b467e7cb83e"
+                ]
+              },
+              {
+                "id": "reg_000044",
+                "parent_id": "reg_000026",
+                "xyz": [
+                  140,
+                  1275,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 195,
+                  "d": 1000
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "d96c469a0252451faeb67b467e7cb83e",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 16,
+            "axis": "z",
+            "coord": 500,
+            "target": {
+              "id": "reg_000043",
+              "parent_id": "reg_000026",
+              "xyz": [
+                140,
+                850,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 1000
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db",
+                "d96c469a0252451faeb67b467e7cb83e"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000045",
+                "parent_id": "reg_000043",
+                "xyz": [
+                  140,
+                  850,
+                  0
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "d96c469a0252451faeb67b467e7cb83e"
+                ]
+              },
+              {
+                "id": "reg_000046",
+                "parent_id": "reg_000043",
+                "xyz": [
+                  140,
+                  850,
+                  500
+                ],
+                "dims": {
+                  "w": 390,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "d96c469a0252451faeb67b467e7cb83e",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 17,
+            "axis": "x",
+            "coord": 300,
+            "target": {
+              "id": "reg_000045",
+              "parent_id": "reg_000043",
+              "xyz": [
+                140,
+                850,
+                0
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "d96c469a0252451faeb67b467e7cb83e"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000047",
+                "parent_id": "reg_000045",
+                "xyz": [
+                  140,
+                  850,
+                  0
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "d96c469a0252451faeb67b467e7cb83e"
+                ]
+              },
+              {
+                "id": "reg_000048",
+                "parent_id": "reg_000045",
+                "xyz": [
+                  300,
+                  850,
+                  0
+                ],
+                "dims": {
+                  "w": 230,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "d96c469a0252451faeb67b467e7cb83e",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 18,
+            "axis": "x",
+            "coord": 300,
+            "target": {
+              "id": "reg_000046",
+              "parent_id": "reg_000043",
+              "xyz": [
+                140,
+                850,
+                500
+              ],
+              "dims": {
+                "w": 390,
+                "h": 425,
+                "d": 500
+              },
+              "piece_ids": [
+                "3200bb20e92c437d8062e3606130f2db"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000049",
+                "parent_id": "reg_000046",
+                "xyz": [
+                  140,
+                  850,
+                  500
+                ],
+                "dims": {
+                  "w": 160,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": [
+                  "3200bb20e92c437d8062e3606130f2db"
+                ]
+              },
+              {
+                "id": "reg_000050",
+                "parent_id": "reg_000046",
+                "xyz": [
+                  300,
+                  850,
+                  500
+                ],
+                "dims": {
+                  "w": 230,
+                  "h": 425,
+                  "d": 500
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "3200bb20e92c437d8062e3606130f2db",
+              "part_id": "comp_0002"
+            }
+          }
+        ]
+      },
+      {
+        "id": "blk_0002",
+        "dims": {
+          "w": 530,
+          "d": 1000,
+          "h": 2500
+        },
+        "order": 2,
+        "cut_sequence": [
+          {
+            "step": 1,
+            "axis": "x",
+            "coord": 190
+          },
+          {
+            "step": 2,
+            "axis": "y",
+            "coord": 2200
+          },
+          {
+            "step": 3,
+            "axis": "x",
+            "coord": 380
+          },
+          {
+            "step": 4,
+            "axis": "x",
+            "coord": 520
+          },
+          {
+            "step": 5,
+            "axis": "y",
+            "coord": 2000
+          },
+          {
+            "step": 6,
+            "axis": "y",
+            "coord": 2340
+          },
+          {
+            "step": 7,
+            "axis": "z",
+            "coord": 425
+          },
+          {
+            "step": 8,
+            "axis": "x",
+            "coord": 500
+          },
+          {
+            "step": 9,
+            "axis": "z",
+            "coord": 850
+          }
+        ],
+        "cut_operations": [
+          {
+            "step": 1,
+            "axis": "y",
+            "coord": 2200,
+            "target": {
+              "id": "reg_000001",
+              "parent_id": null,
+              "xyz": [
+                0,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 2500,
+                "d": 1000
+              },
+              "piece_ids": [
+                "0e1ee94f1f4842d9a4854f53a7dfcf8b",
+                "7b617e9260074d61b0ac198c76407057",
+                "89a33839b2724d46820954a66405db90",
+                "a3da0a29cf3c46c082274e42fbb216b3",
+                "a78743b13dae473586342ba16f745536",
+                "c966679174b44d649f719eff19158911"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000002",
+                "parent_id": "reg_000001",
+                "xyz": [
+                  0,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 2200,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "7b617e9260074d61b0ac198c76407057",
+                  "89a33839b2724d46820954a66405db90",
+                  "a78743b13dae473586342ba16f745536"
+                ]
+              },
+              {
+                "id": "reg_000003",
+                "parent_id": "reg_000001",
+                "xyz": [
+                  0,
+                  2200,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 300,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "0e1ee94f1f4842d9a4854f53a7dfcf8b",
+                  "a3da0a29cf3c46c082274e42fbb216b3",
+                  "c966679174b44d649f719eff19158911"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "89a33839b2724d46820954a66405db90",
+              "part_id": "comp_0001"
+            }
+          },
+          {
+            "step": 2,
+            "axis": "x",
+            "coord": 190,
+            "target": {
+              "id": "reg_000002",
+              "parent_id": "reg_000001",
+              "xyz": [
+                0,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 2200,
+                "d": 1000
+              },
+              "piece_ids": [
+                "7b617e9260074d61b0ac198c76407057",
+                "89a33839b2724d46820954a66405db90",
+                "a78743b13dae473586342ba16f745536"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000004",
+                "parent_id": "reg_000002",
+                "xyz": [
+                  0,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 190,
+                  "h": 2200,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "89a33839b2724d46820954a66405db90"
+                ]
+              },
+              {
+                "id": "reg_000005",
+                "parent_id": "reg_000002",
+                "xyz": [
+                  190,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 340,
+                  "h": 2200,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "7b617e9260074d61b0ac198c76407057",
+                  "a78743b13dae473586342ba16f745536"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "89a33839b2724d46820954a66405db90",
+              "part_id": "comp_0001"
+            }
+          },
+          {
+            "step": 3,
+            "axis": "x",
+            "coord": 380,
+            "target": {
+              "id": "reg_000005",
+              "parent_id": "reg_000002",
+              "xyz": [
+                190,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 340,
+                "h": 2200,
+                "d": 1000
+              },
+              "piece_ids": [
+                "7b617e9260074d61b0ac198c76407057",
+                "a78743b13dae473586342ba16f745536"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000007",
+                "parent_id": "reg_000005",
+                "xyz": [
+                  190,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 190,
+                  "h": 2200,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "a78743b13dae473586342ba16f745536"
+                ]
+              },
+              {
+                "id": "reg_000008",
+                "parent_id": "reg_000005",
+                "xyz": [
+                  380,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 150,
+                  "h": 2200,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "7b617e9260074d61b0ac198c76407057"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "a78743b13dae473586342ba16f745536",
+              "part_id": "comp_0001"
+            }
+          },
+          {
+            "step": 4,
+            "axis": "y",
+            "coord": 2000,
+            "target": {
+              "id": "reg_000008",
+              "parent_id": "reg_000005",
+              "xyz": [
+                380,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 150,
+                "h": 2200,
+                "d": 1000
+              },
+              "piece_ids": [
+                "7b617e9260074d61b0ac198c76407057"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000011",
+                "parent_id": "reg_000008",
+                "xyz": [
+                  380,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 150,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "7b617e9260074d61b0ac198c76407057"
+                ]
+              },
+              {
+                "id": "reg_000012",
+                "parent_id": "reg_000008",
+                "xyz": [
+                  380,
+                  2000,
+                  0
+                ],
+                "dims": {
+                  "w": 150,
+                  "h": 200,
+                  "d": 1000
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "7b617e9260074d61b0ac198c76407057",
+              "part_id": "comp_0003"
+            }
+          },
+          {
+            "step": 5,
+            "axis": "x",
+            "coord": 520,
+            "target": {
+              "id": "reg_000011",
+              "parent_id": "reg_000008",
+              "xyz": [
+                380,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 150,
+                "h": 2000,
+                "d": 1000
+              },
+              "piece_ids": [
+                "7b617e9260074d61b0ac198c76407057"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000013",
+                "parent_id": "reg_000011",
+                "xyz": [
+                  380,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 140,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "7b617e9260074d61b0ac198c76407057"
+                ]
+              },
+              {
+                "id": "reg_000014",
+                "parent_id": "reg_000011",
+                "xyz": [
+                  520,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 10,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "7b617e9260074d61b0ac198c76407057",
+              "part_id": "comp_0003"
+            }
+          },
+          {
+            "step": 6,
+            "axis": "y",
+            "coord": 2340,
+            "target": {
+              "id": "reg_000003",
+              "parent_id": "reg_000001",
+              "xyz": [
+                0,
+                2200,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 300,
+                "d": 1000
+              },
+              "piece_ids": [
+                "0e1ee94f1f4842d9a4854f53a7dfcf8b",
+                "a3da0a29cf3c46c082274e42fbb216b3",
+                "c966679174b44d649f719eff19158911"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000016",
+                "parent_id": "reg_000003",
+                "xyz": [
+                  0,
+                  2200,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 140,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "0e1ee94f1f4842d9a4854f53a7dfcf8b"
+                ]
+              },
+              {
+                "id": "reg_000017",
+                "parent_id": "reg_000003",
+                "xyz": [
+                  0,
+                  2340,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 160,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "a3da0a29cf3c46c082274e42fbb216b3",
+                  "c966679174b44d649f719eff19158911"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "0e1ee94f1f4842d9a4854f53a7dfcf8b",
+              "part_id": "comp_0003"
+            }
+          },
+          {
+            "step": 7,
+            "axis": "z",
+            "coord": 425,
+            "target": {
+              "id": "reg_000017",
+              "parent_id": "reg_000003",
+              "xyz": [
+                0,
+                2340,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 160,
+                "d": 1000
+              },
+              "piece_ids": [
+                "a3da0a29cf3c46c082274e42fbb216b3",
+                "c966679174b44d649f719eff19158911"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000020",
+                "parent_id": "reg_000017",
+                "xyz": [
+                  0,
+                  2340,
+                  0
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 160,
+                  "d": 425
+                },
+                "piece_ids": [
+                  "a3da0a29cf3c46c082274e42fbb216b3"
+                ]
+              },
+              {
+                "id": "reg_000021",
+                "parent_id": "reg_000017",
+                "xyz": [
+                  0,
+                  2340,
+                  425
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 160,
+                  "d": 575
+                },
+                "piece_ids": [
+                  "c966679174b44d649f719eff19158911"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "a3da0a29cf3c46c082274e42fbb216b3",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 8,
+            "axis": "x",
+            "coord": 500,
+            "target": {
+              "id": "reg_000020",
+              "parent_id": "reg_000017",
+              "xyz": [
+                0,
+                2340,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 160,
+                "d": 425
+              },
+              "piece_ids": [
+                "a3da0a29cf3c46c082274e42fbb216b3"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000022",
+                "parent_id": "reg_000020",
+                "xyz": [
+                  0,
+                  2340,
+                  0
+                ],
+                "dims": {
+                  "w": 500,
+                  "h": 160,
+                  "d": 425
+                },
+                "piece_ids": [
+                  "a3da0a29cf3c46c082274e42fbb216b3"
+                ]
+              },
+              {
+                "id": "reg_000023",
+                "parent_id": "reg_000020",
+                "xyz": [
+                  500,
+                  2340,
+                  0
+                ],
+                "dims": {
+                  "w": 30,
+                  "h": 160,
+                  "d": 425
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "a3da0a29cf3c46c082274e42fbb216b3",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 9,
+            "axis": "z",
+            "coord": 850,
+            "target": {
+              "id": "reg_000021",
+              "parent_id": "reg_000017",
+              "xyz": [
+                0,
+                2340,
+                425
+              ],
+              "dims": {
+                "w": 530,
+                "h": 160,
+                "d": 575
+              },
+              "piece_ids": [
+                "c966679174b44d649f719eff19158911"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000025",
+                "parent_id": "reg_000021",
+                "xyz": [
+                  0,
+                  2340,
+                  425
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 160,
+                  "d": 425
+                },
+                "piece_ids": [
+                  "c966679174b44d649f719eff19158911"
+                ]
+              },
+              {
+                "id": "reg_000026",
+                "parent_id": "reg_000021",
+                "xyz": [
+                  0,
+                  2340,
+                  850
+                ],
+                "dims": {
+                  "w": 530,
+                  "h": 160,
+                  "d": 150
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "c966679174b44d649f719eff19158911",
+              "part_id": "comp_0002"
+            }
+          },
+          {
+            "step": 10,
+            "axis": "x",
+            "coord": 500,
+            "target": {
+              "id": "reg_000025",
+              "parent_id": "reg_000021",
+              "xyz": [
+                0,
+                2340,
+                425
+              ],
+              "dims": {
+                "w": 530,
+                "h": 160,
+                "d": 425
+              },
+              "piece_ids": [
+                "c966679174b44d649f719eff19158911"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000027",
+                "parent_id": "reg_000025",
+                "xyz": [
+                  0,
+                  2340,
+                  425
+                ],
+                "dims": {
+                  "w": 500,
+                  "h": 160,
+                  "d": 425
+                },
+                "piece_ids": [
+                  "c966679174b44d649f719eff19158911"
+                ]
+              },
+              {
+                "id": "reg_000028",
+                "parent_id": "reg_000025",
+                "xyz": [
+                  500,
+                  2340,
+                  425
+                ],
+                "dims": {
+                  "w": 30,
+                  "h": 160,
+                  "d": 425
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "c966679174b44d649f719eff19158911",
+              "part_id": "comp_0002"
+            }
+          }
+        ]
+      },
+      {
+        "id": "blk_0001",
+        "dims": {
+          "w": 530,
+          "d": 1000,
+          "h": 2000
+        },
+        "order": 3,
+        "cut_sequence": [
+          {
+            "step": 1,
+            "axis": "x",
+            "coord": 217
+          },
+          {
+            "step": 2,
+            "axis": "x",
+            "coord": 434
+          }
+        ],
+        "cut_operations": [
+          {
+            "step": 1,
+            "axis": "x",
+            "coord": 217,
+            "target": {
+              "id": "reg_000001",
+              "parent_id": null,
+              "xyz": [
+                0,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 530,
+                "h": 2000,
+                "d": 1000
+              },
+              "piece_ids": [
+                "8fa47efcf00f446aa75993423b1fd30c",
+                "fdeeaa482ebc47c088d0ef7601ad0f34"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000002",
+                "parent_id": "reg_000001",
+                "xyz": [
+                  0,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 217,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "fdeeaa482ebc47c088d0ef7601ad0f34"
+                ]
+              },
+              {
+                "id": "reg_000003",
+                "parent_id": "reg_000001",
+                "xyz": [
+                  217,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 313,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "8fa47efcf00f446aa75993423b1fd30c"
+                ]
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "fdeeaa482ebc47c088d0ef7601ad0f34",
+              "part_id": "comp_0004"
+            }
+          },
+          {
+            "step": 2,
+            "axis": "x",
+            "coord": 434,
+            "target": {
+              "id": "reg_000003",
+              "parent_id": "reg_000001",
+              "xyz": [
+                217,
+                0,
+                0
+              ],
+              "dims": {
+                "w": 313,
+                "h": 2000,
+                "d": 1000
+              },
+              "piece_ids": [
+                "8fa47efcf00f446aa75993423b1fd30c"
+              ]
+            },
+            "children": [
+              {
+                "id": "reg_000006",
+                "parent_id": "reg_000003",
+                "xyz": [
+                  217,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 217,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": [
+                  "8fa47efcf00f446aa75993423b1fd30c"
+                ]
+              },
+              {
+                "id": "reg_000007",
+                "parent_id": "reg_000003",
+                "xyz": [
+                  434,
+                  0,
+                  0
+                ],
+                "dims": {
+                  "w": 96,
+                  "h": 2000,
+                  "d": 1000
+                },
+                "piece_ids": []
+              }
+            ],
+            "placed_piece": {
+              "piece_id": "8fa47efcf00f446aa75993423b1fd30c",
+              "part_id": "comp_0004"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
